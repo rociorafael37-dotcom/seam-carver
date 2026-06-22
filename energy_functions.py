@@ -22,3 +22,4 @@ def dual_gradient_energy(x0, x1, y0, y1):
         dual gradient energy at the pixel with those neighbors
     """
     return sum(pow((x0-x1), 2) + pow((y0-y1), 2))
+# aqui estubo tu main
