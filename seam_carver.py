@@ -300,3 +300,4 @@ if __name__ == "__main__":
 
     # simple_energy_map = energy_map(img, simple_energy)
     # display_energy_map(simple_energy_map)
+# funcion
